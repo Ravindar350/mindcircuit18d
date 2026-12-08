@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>MY NAME IS XXXXX</h1>
+<h1>MY NAME IS XXXX</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
