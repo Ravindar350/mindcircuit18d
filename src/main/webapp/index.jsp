@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>RAVINDAR REDDY</h1>
+<h1>I LOVE INDIA</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
